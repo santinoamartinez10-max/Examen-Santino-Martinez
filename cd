@@ -1,0 +1,8 @@
+README.md
+  README.md
+  git add . 
+git commit -m "Agrego README del examen"
+git push -u origin main
+
+git pull -u origin main 
+
